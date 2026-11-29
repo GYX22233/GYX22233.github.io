@@ -24,33 +24,33 @@ I am an associate professor with the School of Integrated Circuit Science and En
 
 
 ## Publications
-— **高迎雪**，陈镗哲，李宗腾，张吉良*. 面向格基密码的统一可配置多项式运算加速器. 电子与信息学报 （T1）, 2026.
+▪ **高迎雪**，陈镗哲，李宗腾，张吉良*. 面向格基密码的统一可配置多项式运算加速器. 电子与信息学报 （T1）, 2026.
 
-— **Yingxue Gao**, Jiliang Zhang, "_Leveraging AI-Inspired Hardware Architecture to Enhance LPN Acceleration in Post-Quantum Cryptography_", in _ACM/IEEE Design Automation Conference_. (**DAC’2026, CCF-A**). 
+▪ **Yingxue Gao**, Jiliang Zhang, "_Leveraging AI-Inspired Hardware Architecture to Enhance LPN Acceleration in Post-Quantum Cryptography_", in _ACM/IEEE Design Automation Conference_. (**DAC’2026, CCF-A**). 
 
-— **Yingxue Gao**, Jiliang Zhang, "_Enhancing Kyber Acceleration in Post-Quantum Cryptography through Configurable Hardware Architecture and Efficient Dataflow Mapping_", in _IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems_. (**TCAD’2026, CCF-A**). 
+▪ **Yingxue Gao**, Jiliang Zhang, "_Enhancing Kyber Acceleration in Post-Quantum Cryptography through Configurable Hardware Architecture and Efficient Dataflow Mapping_", in _IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems_. (**TCAD’2026, CCF-A**). 
 
-— Teng Wang, **Yingxue Gao**, Haoran Xue, Qianyu Cheng, Xianglan Chen, Lei Gong, Changlong Li, Chao Wang, Xuehai Zhou, Huaping Chen, "_Frequency-Oriented HLS Accelerator Exploration via Congestion-Aware Mapping on Multi-Die FPGA_", in _IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems_, doi: 10.1109/TCAD.2026.3696756. (**TCAD’2026, CCF-A**).  
+▪ Teng Wang, **Yingxue Gao**, Haoran Xue, Qianyu Cheng, Xianglan Chen, Lei Gong, Changlong Li, Chao Wang, Xuehai Zhou, Huaping Chen, "_Frequency-Oriented HLS Accelerator Exploration via Congestion-Aware Mapping on Multi-Die FPGA_", in _IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems_, doi: 10.1109/TCAD.2026.3696756. (**TCAD’2026, CCF-A**).  
 
-— **Yingxue Gao**, Teng Wang, Yang Yang, Lei Gong, Xianglan Chen, Chao Wang, Xi Li, Xuehai Zhou, "_Advancing Neuromorphic Architecture Towards Emerging Spiking Neural Network on FPGA_", in _IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems_, pp. 3465-3478, Sep. 2025. (**TCAD’2025, CCF-A**).
+▪ **Yingxue Gao**, Teng Wang, Yang Yang, Lei Gong, Xianglan Chen, Chao Wang, Xi Li, Xuehai Zhou, "_Advancing Neuromorphic Architecture Towards Emerging Spiking Neural Network on FPGA_", in _IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems_, pp. 3465-3478, Sep. 2025. (**TCAD’2025, CCF-A**).
 
-— **Yingxue Gao**, Teng Wang, Lei Gong, Chao Wang, Dong Dai, Yang Yang, Xianglan Chen, Xi Li and Xuehai Zhou, "_Hardware Accelerated Vision Transformer via Heterogeneous Architecture Design and Adaptive Dataflow Mapping_," in _IEEE Transactions on Computers_, pp. 1224-1238, Apr. 2025. (**TC’2025, CCF-A**).
+▪ **Yingxue Gao**, Teng Wang, Lei Gong, Chao Wang, Dong Dai, Yang Yang, Xianglan Chen, Xi Li and Xuehai Zhou, "_Hardware Accelerated Vision Transformer via Heterogeneous Architecture Design and Adaptive Dataflow Mapping_," in _IEEE Transactions on Computers_, pp. 1224-1238, Apr. 2025. (**TC’2025, CCF-A**).
 
-— Yang Yang, Chao Wang, Lei Gong, Min Wu, Zhenghua Chen, **Yingxue Gao**, Teng Wang, Xuehai Zhou, "_Uncertainty-Aware Self-Knowledge Distillation_", in _IEEE Transactions on Circuits and Systems for Video Technology_, pp. 4464-4478, May 2025. (**TCSVT’2025, CCF-B**)
+▪ Yang Yang, Chao Wang, Lei Gong, Min Wu, Zhenghua Chen, **Yingxue Gao**, Teng Wang, Xuehai Zhou, "_Uncertainty-Aware Self-Knowledge Distillation_", in _IEEE Transactions on Circuits and Systems for Video Technology_, pp. 4464-4478, May 2025. (**TCSVT’2025, CCF-B**)
 
-— **Yingxue Gao**, Teng Wang, Lei Gong, Chao Wang, Yiqing Hu, Yi Yang, Zhongming Liu, Xi Li, Xuehai Zhou, "_Enhancing Graph Random Walk Acceleration via Efficient Dataflow and Hybrid Memory Architecture_, " in _IEEE Transactions on Computers_, pp. 887-901, Mar. 2024. (**TC’2024, CCF-A**).
+▪ **Yingxue Gao**, Teng Wang, Lei Gong, Chao Wang, Yiqing Hu, Yi Yang, Zhongming Liu, Xi Li, Xuehai Zhou, "_Enhancing Graph Random Walk Acceleration via Efficient Dataflow and Hybrid Memory Architecture_, " in _IEEE Transactions on Computers_, pp. 887-901, Mar. 2024. (**TC’2024, CCF-A**).
 
-— **Yingxue Gao**, Lei Gong, Chao Wang, Teng Wang, Xi Li and Xuehai Zhou, "_Algorithm/Hardware Co-optimization for Sparsity-Aware SpMM Acceleration of GNNs_," in _IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems_, pp. 4763-4776, Dec. 2023. (**TCAD’2023, CCF-A**).
+▪ **Yingxue Gao**, Lei Gong, Chao Wang, Teng Wang, Xi Li and Xuehai Zhou, "_Algorithm/Hardware Co-optimization for Sparsity-Aware SpMM Acceleration of GNNs_," in _IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems_, pp. 4763-4776, Dec. 2023. (**TCAD’2023, CCF-A**).
 
-— **Yingxue Gao**, Teng Wang, Lei Gong, Chao Wang, Xi Li and Xuehai Zhou, "_FastRW: A Dataflow-Efficient and Memory-Aware Accelerator for Graph Random Walk on FPGAs_," _Design, Automation & Test in Europe Conference & Exhibition_, pp. 1-6. (**DATE’2023, CCF-B**).
+▪ **Yingxue Gao**, Teng Wang, Lei Gong, Chao Wang, Xi Li and Xuehai Zhou, "_FastRW: A Dataflow-Efficient and Memory-Aware Accelerator for Graph Random Walk on FPGAs_," _Design, Automation & Test in Europe Conference & Exhibition_, pp. 1-6. (**DATE’2023, CCF-B**).
 
-— **Yingxue Gao**, Lei Gong, Chao Wang and Xuehai Zhou, "_Work-in-Progress: HeteroRW: A Generalized and Efficient Framework for Random Walks in Graph Analysis_," _International Conference on Hardware/Software Codesign and System Synthesis_, pp. 9-10. (**CODES+ISSS’2022, CCF-B**).
+▪ **Yingxue Gao**, Lei Gong, Chao Wang and Xuehai Zhou, "_Work-in-Progress: HeteroRW: A Generalized and Efficient Framework for Random Walks in Graph Analysis_," _International Conference on Hardware/Software Codesign and System Synthesis_, pp. 9-10. (**CODES+ISSS’2022, CCF-B**).
 
-— **Yingxue Gao**, Lei Gong, Chao Wang, Teng Wang and Xuehai Zhou, "_SDMA: An Efficient and Flexible Sparse-Dense Matrix-Multiplication Architecture for GNNs_," _International Conference on Field-Programmable Logic and Applications_, pp. 307-312. (**FPL’2022, CCF-C**).
+▪ **Yingxue Gao**, Lei Gong, Chao Wang, Teng Wang and Xuehai Zhou, "_SDMA: An Efficient and Flexible Sparse-Dense Matrix-Multiplication Architecture for GNNs_," _International Conference on Field-Programmable Logic and Applications_, pp. 307-312. (**FPL’2022, CCF-C**).
 
-— Teng Wang, Lei Gong, Chao Wang, Yang Yang, **Yingxue Gao**, Xuehai Zhou, Huaping Chen, "_Via: A novel vision-transformer accelerator based on fpga_", in _IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems_, pp. 4088-4099, Nov. 2022. (**TCAD’2022, CCF-A**).
+▪ Teng Wang, Lei Gong, Chao Wang, Yang Yang, **Yingxue Gao**, Xuehai Zhou, Huaping Chen, "_Via: A novel vision-transformer accelerator based on fpga_", in _IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems_, pp. 4088-4099, Nov. 2022. (**TCAD’2022, CCF-A**).
 
-— Teng Wang, Lei Gong, Chao Wang, Yang Yang, **Yingxue Gao**, "_Multi-clusters: An Efficient Design Paradigm of NN Accelerator Architecture Based on FPGA_", _IFIP International Conference on Network and Parallel Computing_, pp. 143-154. (**NPC’2022, CCF-C**)
+▪ Teng Wang, Lei Gong, Chao Wang, Yang Yang, **Yingxue Gao**, "_Multi-clusters: An Efficient Design Paradigm of NN Accelerator Architecture Based on FPGA_", _IFIP International Conference on Network and Parallel Computing_, pp. 143-154. (**NPC’2022, CCF-C**)
 
 
 

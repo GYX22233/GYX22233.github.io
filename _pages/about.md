@@ -13,8 +13,9 @@ I am an associate professor with the School of Integrated Circuit Science and En
 
 ## Research Interests    
 • Post-Quantum Cryptographic Hardware Acceleration  
-• Advanced Cryptographic Hardware Acceleration  
-• AI Hardware Acceleration
+• Zero-Knowledge Proof Hardware Acceleration  
+• AI Hardware Acceleration  
+• Fault-Tolerant Computing and Secure Chip Architectures
 
 
 ## Education & Work Experience

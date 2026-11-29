@@ -13,7 +13,7 @@ I am an associate professor with the School of Integrated Circuit Science and En
 
 ## Research Interests    
 • Post-Quantum Cryptographic Hardware Acceleration  
-• Advanced Cryptographic Hardware Acceleration 
+• Advanced Cryptographic Hardware Acceleration  
 • AI Hardware Acceleration
 
 

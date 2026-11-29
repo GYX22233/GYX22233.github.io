@@ -11,9 +11,9 @@ redirect_from:
 I am an associate professor with the School of Integrated Circuit Science and Engineering at Nanjing University of Posts. Previously, I received the Ph.D. degree in Computer Science and Technology from the University of Science and Technology of China (USTC) in June 2025 and the B.S. degree in Computer Science and Technology from the Dalian University of Technology (DLUT) in June 2020. My research interests include Advanced Cryptographic Hardware Acceleration, Post-Quantum Cryptographic Hardware Acceleration, and AI Hardware Acceleration.
 
 
-## Research Interests   
-• Advanced Cryptographic Hardware Acceleration  
+## Research Interests    
 • Post-Quantum Cryptographic Hardware Acceleration  
+• Advanced Cryptographic Hardware Acceleration 
 • AI Hardware Acceleration
 
 
@@ -24,7 +24,7 @@ I am an associate professor with the School of Integrated Circuit Science and En
 
 
 ## Publications
-▪ **高迎雪**，陈镗哲，李宗腾，张吉良. 面向格基密码的统一可配置多项式运算加速器. 电子与信息学报 （T1）, 2026.
+▪ **高迎雪**，陈镗哲，李宗腾，张吉良. 面向格基密码的统一可配置多项式运算加速器. **电子与信息学报** （**2026, T1**）.
 
 ▪ **Yingxue Gao**, Jiliang Zhang, "_Leveraging AI-Inspired Hardware Architecture to Enhance LPN Acceleration in Post-Quantum Cryptography_", in _ACM/IEEE Design Automation Conference_. (**DAC’2026, CCF-A**). 
 
@@ -64,9 +64,14 @@ I am an associate professor with the School of Integrated Circuit Science and En
 • Microprocessors and Microsystems  
 • IET Computers & Digital Techniques  
 • 《电子与信息学报》
+• 《集成电路与嵌入式系统》
 
+## Course
+• 《智能处理器芯片架构设计》，2026年秋，研究生
 
 ## Awards & Academic Activities
+- 2026.11, **Technical Program Committee (TPC) Member**, ACM/IEEE Design Automation Conference (DAC’2027, CCF-A)
+- 2026.09, **Invited Talk**, “[Post-Quantum Cryptography Hardware Acceleration]”, 2026 International Conference on Circuits and Systems（ICCS）
 - 2026.08, **Forum Chair**, [CF01: The 11th National Hardware Security Forum (I)](https://mp.weixin.qq.com/s/bYHMRY5FYPA1e3eARrapqA?click_id=1173848824), CCF Chip 2026
 - 2026.08, **Tutorial Chair**, ITC-Asia 2026
 - 2026.08, **Session Chair**, ITC-Asia 2026
@@ -79,7 +84,7 @@ I am an associate professor with the School of Integrated Circuit Science and En
 - 2025.11, **Forum Chair**, “Advanced Cryptographic Hardware Acceleration,” the 6th CCF Conference on Integrated Circuits Design and Automation (CCFDAC 2025).
 - 2025.11, **Invited Talk**, “Enhancing Kyber Acceleration in Post-Quantum Cryptography through Configurable Hardware Architecture and Efficient Dataflow Mapping,” the 6th CCF Conference on Integrated Circuits Design and Automation (CCFDAC 2025).
 - 2025.10, **Invited Talk**, “[Artificial Intelligence and Post-Quantum Cryptographic Hardware Acceleration](https://hrbust.edu.cn/info/1069/28284.htm),” CCF Campus Outreach Program, No. 1319
-- 2025, **Technical Program Committee (TPC) Member**, ACM/IEEE Design Automation Conference (DAC, CCF-A)
+- 2025, **Technical Program Committee (TPC) Member**, ACM/IEEE Design Automation Conference (DAC’2026, CCF-A)
 - 2025, **Executive Committee Member**, CCF Technical Committee on Fault-Tolerant Computing (CCF容错计算专委会)
 
 

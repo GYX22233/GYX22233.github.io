@@ -24,7 +24,7 @@ I am an associate professor with the School of Integrated Circuit Science and En
 
 
 ## Publications
-▪ **高迎雪**，陈镗哲，李宗腾，张吉良*. 面向格基密码的统一可配置多项式运算加速器. 电子与信息学报 （T1）, 2026.
+▪ **高迎雪**，陈镗哲，李宗腾，张吉良. 面向格基密码的统一可配置多项式运算加速器. 电子与信息学报 （T1）, 2026.
 
 ▪ **Yingxue Gao**, Jiliang Zhang, "_Leveraging AI-Inspired Hardware Architecture to Enhance LPN Acceleration in Post-Quantum Cryptography_", in _ACM/IEEE Design Automation Conference_. (**DAC’2026, CCF-A**). 
 

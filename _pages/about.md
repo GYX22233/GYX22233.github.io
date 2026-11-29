@@ -13,8 +13,8 @@ I am an associate professor with the School of Integrated Circuit Science and En
 
 ## Research Interests    
 • Post-Quantum Cryptographic Architecture Design  
-• Zero-Knowledge Proof Architecture Design 
-• AI Architecture Design
+• Zero-Knowledge Proof Architecture Design  
+• AI Architecture Design  
 • Fault-Tolerant Computing and Secure Chip Architectures
 
 

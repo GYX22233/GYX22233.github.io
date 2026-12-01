@@ -70,6 +70,7 @@ I am an associate professor with the School of Integrated Circuit Science and En
 
 
 ## Awards & Academic Activities
+- 2026.12, **委员**，中国通信学会智能超表面专委会
 - 2026.11, **Technical Program Committee (TPC) Member**, ACM/IEEE Design Automation Conference (DAC’2027, CCF-A)
 - 2026.09, **Invited Talk**, “[Post-Quantum Cryptography Hardware Acceleration]”, 2026 International Conference on Circuits and Systems（ICCS）
 - 2026.08, **Forum Chair**, [CF01: The 11th National Hardware Security Forum (I)](https://mp.weixin.qq.com/s/bYHMRY5FYPA1e3eARrapqA?click_id=1173848824), CCF Chip 2026
@@ -85,7 +86,7 @@ I am an associate professor with the School of Integrated Circuit Science and En
 - 2025.11, **Invited Talk**, “Enhancing Kyber Acceleration in Post-Quantum Cryptography through Configurable Hardware Architecture and Efficient Dataflow Mapping,” the 6th CCF Conference on Integrated Circuits Design and Automation (CCFDAC 2025).
 - 2025.10, **Invited Talk**, “[Artificial Intelligence and Post-Quantum Cryptographic Hardware Acceleration](https://hrbust.edu.cn/info/1069/28284.htm),” CCF Campus Outreach Program, No. 1319
 - 2025, **Technical Program Committee (TPC) Member**, ACM/IEEE Design Automation Conference (DAC’2026, CCF-A)
-- 2025, **Executive Committee Member**, CCF Technical Committee on Fault-Tolerant Computing (CCF容错计算专委会)
+- 2025, **执行委员**, CCF Technical Committee on Fault-Tolerant Computing (CCF容错计算专委会)
 
 ## Course
 • 《智能处理器芯片架构设计》，2026年秋，研究生

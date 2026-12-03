@@ -88,7 +88,7 @@ I am an associate professor with the School of Integrated Circuit Science and En
 - 2025, **Technical Program Committee (TPC) Member**, ACM/IEEE Design Automation Conference (DAC’2026, CCF-A)
 - 2025, **执行委员**, CCF Technical Committee on Fault-Tolerant Computing (CCF容错计算专委会)
 
-## Course and Education
+## Teaching and Education
 • 《智能处理器芯片架构设计》，2026年秋，研究生  
 • 集成电路设计与集成系统（EDA菁英班）专业成长导师  
 • 集成电路设计与集成系统专业班主任  

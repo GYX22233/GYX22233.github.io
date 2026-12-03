@@ -88,8 +88,12 @@ I am an associate professor with the School of Integrated Circuit Science and En
 - 2025, **Technical Program Committee (TPC) Member**, ACM/IEEE Design Automation Conference (DAC’2026, CCF-A)
 - 2025, **执行委员**, CCF Technical Committee on Fault-Tolerant Computing (CCF容错计算专委会)
 
-## Course
-• 《智能处理器芯片架构设计》，2026年秋，研究生
+## Course and Education
+• 《智能处理器芯片架构设计》，2026年秋，研究生  
+• 集成电路设计与集成系统（EDA菁英班）专业成长导师  
+• 集成电路设计与集成系统专业班主任  
+• 第八届中国计算机教育大会计算机类教学和实验案例二等奖《面向后量子密码的Schoolbook多项式乘法加速器设计与优化实验》，2026年
+
 
 ## Correspondence
 • **Email**: gyingxue@njupt.edu.cn  

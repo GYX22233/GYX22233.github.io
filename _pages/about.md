@@ -20,8 +20,8 @@ I am an associate professor with the School of Integrated Circuit Science and En
 
 ## Education & Work Experience
 • Associate Professor in Nanjing University of Posts and Telecommunications (NJUPT), China, Since 2025  
-• Ph.D. in University of Science and Technology of China (USTC), China, 2025  
-• B.S. in Dalian University of Technology (DLUT), China, 2020
+• Ph.D. in University of Science and Technology of China (USTC), China, 2020.09-2025.06  
+• B.S. in Dalian University of Technology (DLUT), China, 2016.09-2020.06
 
 
 ## Publications

@@ -92,7 +92,7 @@ I am an associate professor with the School of Integrated Circuit Science and En
 • 《智能处理器芯片架构设计》，2026年秋，研究生  
 • 集成电路设计与集成系统（EDA菁英班）专业成长导师  
 • 集成电路设计与集成系统专业班主任  
-• 中国计算机教育大会计算机类教学和实验案例二等奖《面向后量子密码的Schoolbook多项式乘法加速器设计与优化实验》，2026年
+• 中国计算机教育大会计算机类案例二等奖《面向后量子密码的Schoolbook多项式乘法加速器设计与优化实验》，2026年
 
 
 ## Correspondence

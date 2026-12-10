@@ -65,7 +65,8 @@ I am an associate professor with the School of Integrated Circuit Science and En
 • Microprocessors and Microsystems  
 • IET Computers & Digital Techniques  
 • 《电子与信息学报》  
-• 《集成电路与嵌入式系统》
+• 《集成电路与嵌入式系统》  
+• 《南京邮电大学学报 (自然科学版)》
 
 
 

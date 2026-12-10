@@ -54,40 +54,47 @@ I am an associate professor with the School of Integrated Circuit Science and En
 ▪ Teng Wang, Lei Gong, Chao Wang, Yang Yang, **Yingxue Gao**, "_Multi-clusters: An Efficient Design Paradigm of NN Accelerator Architecture Based on FPGA_", _IFIP International Conference on Network and Parallel Computing_, pp. 143-154. (**NPC’2022, CCF-C**)
 
 
-
-## Reviewer
-• IEEE Transactions on Very Large Scale Integration Systems (TVLSI)  
-• IEEE Transactions on Circuits and Systems I: Regular Papers  (TCAS-I)   
-• IEEE Transactions on Circuits and Systems II: Express Briefs  (TCAS-II)   
-• IEEE/ACM Transactions on Computational Biology and Bioinformatics (TCBB)   
-• Frontiers of Information Technology & Electronic Engineering (FITEE, T1)  
-• International Journal of Electronics  
-• Microprocessors and Microsystems  
-• IET Computers & Digital Techniques  
-• 《电子与信息学报》  
-• 《集成电路与嵌入式系统》  
-• 《南京邮电大学学报 (自然科学版)》
-
-
-
-## Awards & Academic Activities
-- 2026.12, **Committee Member (委员)**，Technical Committee on Intelligent Metasurface Technology, China Institute of Communications (CIC) (中国通信学会智能超表面专委会)
-- 2026.11, **Technical Program Committee (TPC) Member**, ACM/IEEE Design Automation Conference (DAC’2027, CCF-A)
-- 2026.09, **Invited Talk**, “[Post-Quantum Cryptography Hardware Acceleration]”, 2026 International Conference on Circuits and Systems（ICCS）
-- 2026.08, **Forum Chair**, [CF01: The 11th National Hardware Security Forum (I)](https://mp.weixin.qq.com/s/bYHMRY5FYPA1e3eARrapqA?click_id=1173848824), CCF Chip 2026
-- 2026.08, **Tutorial Chair**, ITC-Asia 2026
-- 2026.08, **Session Chair**, ITC-Asia 2026
-- 2026.07, **Technical Program Committee (TPC) Member**, CCF Chip 2026
-- 2026.06, **Excellent Scholar of the “Xinghang Program” (星航计划优秀学者)**, *Journal of Electronics & Information Technology* (《电子与信息学报》)
-- 2026.05, **Invited Talk**, “[Advanced Cryptographic Hardware Acceleration](https://www.risalliance.com/%E5%85%88%E8%BF%9B%E5%AF%86%E7%A0%81%E7%A1%AC%E4%BB%B6%E5%8A%A0%E9%80%9F/),” RISTA Frontier Lecture Series, Season 5, Episode 3
-- 2026.04, **Editorial Board Member for the Special Issue on “Advanced Integrated Circuit Technology”**, *Journal of Electronics & Information Technology* (《电子与信息学报》)
-- 2026, **Lead Organizer of the Special Topic on “Hardware Security”**, *Journal of Cybersecurity* (《网络与信息安全学报》)
+## Honors and Awards
+- 2026.06, **Excellent Scholar of the “Xinghang Program” (星航计划优秀学者)**, *Journal of Electronics & Information Technology* (《电子与信息学报》).
 - 2025.11, **Recipient of the CCF Doctoral Dissertation Incentive Program (CCF博士学位论文激励计划)**, CCF Technical Committee on Integrated Circuit Design.
-- 2025.11, **Forum Chair**, “Advanced Cryptographic Hardware Acceleration,” the 6th CCF Conference on Integrated Circuits Design and Automation (CCFDAC 2025).
-- 2025.11, **Invited Talk**, “Enhancing Kyber Acceleration in Post-Quantum Cryptography through Configurable Hardware Architecture and Efficient Dataflow Mapping,” the 6th CCF Conference on Integrated Circuits Design and Automation (CCFDAC 2025).
-- 2025.10, **Invited Talk**, “[Artificial Intelligence and Post-Quantum Cryptographic Hardware Acceleration](https://hrbust.edu.cn/info/1069/28284.htm),” CCF Campus Outreach Program, No. 1319
-- 2025, **Technical Program Committee (TPC) Member**, ACM/IEEE Design Automation Conference (DAC’2026, CCF-A)
-- 2025, **Executive Committee Member (执行委员)**, CCF Technical Committee on Fault-Tolerant Computing (CCF容错计算专委会)
+
+## Academic Service
+- **Committee Member (委员)**, Technical Committee on Intelligent Metasurface Technology, China Institute of Communications (CIC) (中国通信学会智能超表面专委会), 2026-.
+- **Executive Committee Member (执行委员)**, CCF Technical Committee on Fault-Tolerant Computing (CCF容错计算专委会), 2025–.
+- **Technical Program Committee Member**, ACM/IEEE Design Automation Conference (DAC, CCF-A), 2026–2027.
+- **Technical Program Committee Member**, CCF Chip, 2026.
+- **Technical Program Committee Member**, ITC-Asia 2026.
+- **Forum Chair**, [CF01: The 11th National Hardware Security Forum (I)](https://mp.weixin.qq.com/s/bYHMRY5FYPA1e3eARrapqA?click_id=1173848824), CCF Chip 2026.
+- **Tutorial Chair**, ITC-Asia 2026.
+- **Session Chair**, ITC-Asia 2026.
+- **Forum Chair**, “Advanced Cryptographic Hardware Acceleration,” CCFDAC 2025.
+
+
+**Editorial Service**
+- **Editorial Board Member for the Special Issue on “Advanced Integrated Circuit Technology”**, *Journal of Electronics & Information Technology* (《电子与信息学报》), 2026.
+- **Lead Organizer of the Special Topic on “Hardware Security”**, *Journal of Cybersecurity* (《网络与信息安全学报》), 2026.
+
+
+**Journal Reviewing**
+- IEEE Transactions on Very Large Scale Integration Systems (TVLSI)
+- IEEE Transactions on Circuits and Systems I: Regular Papers (TCAS-I)
+- IEEE Transactions on Circuits and Systems II: Express Briefs (TCAS-II)
+- IEEE/ACM Transactions on Computational Biology and Bioinformatics (TCBB)
+- Frontiers of Information Technology & Electronic Engineering (FITEE, T1)
+- International Journal of Electronics
+- Microprocessors and Microsystems
+- IET Computers & Digital Techniques
+- 《电子与信息学报》
+- 《集成电路与嵌入式系统》
+- 《南京邮电大学学报（自然科学版）》
+
+
+## Invited Talks
+- 2026.09, “Post-Quantum Cryptography Hardware Acceleration,” 2026 International Conference on Circuits and Systems (ICCS).
+- 2026.05, “[Advanced Cryptographic Hardware Acceleration](https://www.risalliance.com/%E5%85%88%E8%BF%9B%E5%AF%86%E7%A0%81%E7%A1%AC%E4%BB%B6%E5%8A%A0%E9%80%9F/),” RISTA Frontier Lecture Series, Season 5, Episode 3.
+- 2025.11, “Enhancing Kyber Acceleration in Post-Quantum Cryptography through Configurable Hardware Architecture and Efficient Dataflow Mapping,” CCFDAC 2025.
+- 2025.10, “[Artificial Intelligence and Post-Quantum Cryptographic Hardware Acceleration](https://hrbust.edu.cn/info/1069/28284.htm),” CCF Campus Outreach Program, No. 1319.
+
 
 ## Teaching and Education
 • 《智能处理器芯片架构设计》，2026年秋，研究生  

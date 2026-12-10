@@ -58,6 +58,7 @@ I am an associate professor with the School of Integrated Circuit Science and En
 - 2026.06, **Excellent Scholar of the “Xinghang Program” (星航计划优秀学者)**, *Journal of Electronics & Information Technology* (《电子与信息学报》).
 - 2025.11, **Recipient of the CCF Doctoral Dissertation Incentive Program (CCF博士学位论文激励计划)**, CCF Technical Committee on Integrated Circuit Design.
 
+
 ## Academic Service
 - **Committee Member (委员)**, Technical Committee on Intelligent Metasurface Technology, China Institute of Communications (CIC) (中国通信学会智能超表面专委会), 2026-.
 - **Executive Committee Member (执行委员)**, CCF Technical Committee on Fault-Tolerant Computing (CCF容错计算专委会), 2025–.

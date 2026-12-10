@@ -60,7 +60,7 @@ I am an associate professor with the School of Integrated Circuit Science and En
 
 
 ## Academic Service
-- **Committee Member (委员)**, Technical Committee on Intelligent Metasurface Technology, China Institute of Communications (CIC) (中国通信学会智能超表面专委会), 2026-.
+- **Committee Member (委员)**, Technical Committee on Intelligent Metasurface Technology, China Institute of Communications (CIC) (中国通信学会智能超表面专委会), 2026–.
 - **Executive Committee Member (执行委员)**, CCF Technical Committee on Fault-Tolerant Computing (CCF容错计算专委会), 2025–.
 - **Technical Program Committee Member**, ACM/IEEE Design Automation Conference (DAC, CCF-A), 2026–2027.
 - **Technical Program Committee Member**, CCF Chip, 2026.

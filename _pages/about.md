@@ -71,12 +71,12 @@ I am an associate professor with the School of Integrated Circuit Science and En
 - **Forum Chair**, “Advanced Cryptographic Hardware Acceleration,” CCFDAC 2025.
 
 
-## **Editorial Service**
+## Editorial Service
 - **Editorial Board Member for the Special Issue on “Advanced Integrated Circuit Technology”**, *Journal of Electronics & Information Technology* (《电子与信息学报》), 2026.
 - **Lead Organizer of the Special Topic on “Hardware Security”**, *Journal of Cybersecurity* (《网络与信息安全学报》), 2026.
 
 
-## **Journal Reviewing**
+## Journal Reviewing
 - IEEE Transactions on Very Large Scale Integration Systems (TVLSI)
 - IEEE Transactions on Circuits and Systems I: Regular Papers (TCAS-I)
 - IEEE Transactions on Circuits and Systems II: Express Briefs (TCAS-II)

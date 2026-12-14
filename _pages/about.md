@@ -64,6 +64,7 @@ I am an associate professor with the School of Integrated Circuit Science and En
 - **Executive Committee Member (执行委员)**, CCF Technical Committee on Fault-Tolerant Computing (CCF容错计算专委会), 2025–.
 - **Technical Program Committee Member**, ACM/IEEE Design Automation Conference (DAC, CCF-A), 2026–2027.
 - **Technical Program Committee Member**, CCF Chip, 2026.
+- **Publicity	 Chair**, IEEE Asian Test Symposium (ATS) 2027.
 - **Technical Program Committee Member**, ITC-Asia 2026.
 - **Forum Chair**, [CF01: The 11th National Hardware Security Forum (I)](https://mp.weixin.qq.com/s/bYHMRY5FYPA1e3eARrapqA?click_id=1173848824), CCF Chip 2026.
 - **Tutorial Chair**, ITC-Asia 2026.
